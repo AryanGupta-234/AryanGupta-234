@@ -1,0 +1,35 @@
+name: Refresh Pixel Studio
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    paths:
+      - 'scripts/update_studio.py'
+      - '.github/workflows/pixel-studio.yml'
+permissions:
+  contents: write
+concurrency:
+  group: pixel-studio
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Update artwork
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/update_studio.py
+      - name: Commit refreshed artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/nobad-studio.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh pixel studio"
+            git push
+          fi
