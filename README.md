@@ -12,6 +12,16 @@
 
 </div>
 
+## Pixel Studio
+
+<div align="center">
+
+<img src="./assets/nobad-studio.svg" alt="Animated NOBAD pixel developer studio" width="880"/>
+
+<sub>Systems lab · GitHub activity · language mix · weather · IST snapshot</sub>
+
+</div>
+
 ## 🟧 NOBAD · [nobad-studio](https://github.com/nobad-studio)
 
 Private, open-source software for Windows. No accounts, no telemetry, releases built by CI and attested.
