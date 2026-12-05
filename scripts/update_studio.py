@@ -63,3 +63,16 @@ except Exception as e:
     for i in range(1,4):
         put(f"lang{i}", "--")
 tree.write(path, encoding="unicode")
+
+# Keep the reference-inspired room in the README in sync with the same public snapshot.
+room_path = Path("assets/night-shift.svg")
+if room_path.is_file():
+    room_tree = ET.parse(room_path)
+    room = {node.get("id"): node for node in room_tree.getroot().iter() if node.get("id")}
+    for target, source in (("roomPush", "commit"), ("roomWeather", "weather"),
+                           ("roomLang1", "lang1"), ("roomLang2", "lang2")):
+        if target in room:
+            room[target].text = nodes[source].text
+    if "roomRain" in room:
+        room["roomRain"].set("visibility", nodes["rain"].get("visibility", "hidden"))
+    room_tree.write(room_path, encoding="unicode")

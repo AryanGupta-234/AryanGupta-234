@@ -2,87 +2,34 @@
 
 # Aryan Gupta
 
-**Founder of [NOBAD](https://nobad-platform.nobad-studio.workers.dev/) · Systems & automation engineer, building privacy-first software with AI.**
+<img src="./assets/night-shift.svg" width="832" alt="Pixel-art developer room with a Lucknow weather display and a terminal showing recent public GitHub activity." />
 
-<img src="./assets/night-shift.svg" width="960" alt="NOBAD Night Shift: a pixel-art studio with a rainy window, warm desk lamp, terminal monitors, bookshelves, a plant, and a sleeping cat." />
+<sub>The window reflects the latest Lucknow weather snapshot. The monitor shows a recent public push, and the shelf lists languages from my repos.</sub>
 
-<sub>01 / NIGHT SHIFT · LUCKNOW, INDIA</sub>
+[GitHub](https://github.com/AryanGupta-234) · [Website](https://nobad-platform.nobad-studio.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/aryan-gupta-0163a1240/)
 
-[Workbench](#workbench) · [Lab Notes](#lab-notes) · [Engineering](#engineering) · [Archive](#archive)
+<img src="./assets/profile-dashboard.svg" width="832" alt="Aryan Gupta. Founder of NOBAD · Systems &amp; automation engineer, building privacy-first software with AI. Dashboard with public GitHub stats, four featured projects and a contribution heatmap." />
+
+[PyAutoPilot](https://github.com/AryanGupta-234/PyAutoPilot) · [Image-fitter](https://github.com/AryanGupta-234/Image-fitter) · [Instagram Flask app](https://github.com/AryanGupta-234/instagram_api-using-flask) · [NOBAD VPN](https://github.com/nobad-studio/Nobad-VPN)
 
 </div>
 
----
-
-## Workbench
-
-**[NOBAD Studio](https://github.com/nobad-studio)** · Software with a point of view.
-
-Open-source Windows tools, with no accounts or telemetry.
-
-**`01 / FIND`** · Search your PC the way you remember things. Try *“rent PDF from last week”* or *“beach photos in March”*. The search runs locally and backs off when your PC is busy.  
-[Download](https://github.com/nobad-studio/find/releases) · [Source](https://github.com/nobad-studio/find)
-
-**`02 / VPN`** · WireGuard for Windows with a kill switch, DNS leak protection, and a trust grade for unfamiliar Wi-Fi networks.  
-[Download](https://github.com/nobad-studio/Nobad-VPN/releases?q=vpn-v) · [Source](https://github.com/nobad-studio/Nobad-VPN)
-
-**`03 / FILE BRIDGE`** · Browse, edit, sync, and back up server files from Windows over SFTP. Built with [@harshRaj1601](https://github.com/harshRaj1601).  
-[Download](https://github.com/nobad-studio/file-bridge/releases) · [Source](https://github.com/nobad-studio/file-bridge)
-
 <details>
-<summary>Studio infrastructure</summary>
+<summary>More from NOBAD Studio</summary>
 
-[Website source](https://github.com/nobad-studio/website) · [Contributor decisions](https://github.com/nobad-studio/memory) · [Community files](https://github.com/nobad-studio/.github)
+- **[NOBAD Find](https://github.com/nobad-studio/find)** · Local Windows file and photo search. [Download](https://github.com/nobad-studio/find/releases)
+- **[NOBAD VPN](https://github.com/nobad-studio/Nobad-VPN)** · WireGuard for Windows. [Download](https://github.com/nobad-studio/Nobad-VPN/releases?q=vpn-v)
+- **[NOBAD File Bridge](https://github.com/nobad-studio/file-bridge)** · SFTP file tools, built with [@harshRaj1601](https://github.com/harshRaj1601). [Download](https://github.com/nobad-studio/file-bridge/releases)
+- **[SENTI](https://github.com/AryanGupta-234/SENTI)** · Local Windows assistant that runs only approved actions.
+- [Studio website source](https://github.com/nobad-studio/website) · [Contributor decisions](https://github.com/nobad-studio/memory) · [Community files](https://github.com/nobad-studio/.github)
 
 </details>
 
-## Lab Notes
-
-- **[SENTI](https://github.com/AryanGupta-234/SENTI)** · A local Windows assistant that reads system state, explains what it finds, and runs only approved actions.
-- **[PyAutoPilot](https://github.com/AryanGupta-234/PyAutoPilot)** · Finds and installs a Python script’s missing dependencies to get it running on a fresh machine.
-
 <details>
-<summary>Open the studio’s GitHub activity panel</summary>
-
-<img src="./assets/nobad-studio.svg" width="880" alt="Scheduled Pixel Studio snapshot showing public GitHub activity, languages, local weather and time." />
-
-</details>
-
-## Engineering
+<summary>Engineering and earlier projects</summary>
 
 At **Tata Consultancy Services**, I build automation for core banking systems on RHEL: health checks, batch workflow checks, IBM DB2 transaction validation, and incident alerts through ServiceNow and SendGrid.
 
-~~~text
-RHEL health checks  →  DB2 validation  →  ServiceNow incidents
-                                       ↳  SendGrid alerts
-~~~
-
-<details>
-<summary>Tools at the desk</summary>
-
-- **Systems & delivery:** RHEL, Windows, AWS, Git, GitHub Actions
-- **Automation:** Bash, cron, PowerShell, Python, ServiceNow REST, SendGrid
-- **Data:** DB2, SQL, Power BI, Excel
-- **Apps & local AI:** Flutter, Ollama, coding agents
+[Hospitality Analysis](https://github.com/AryanGupta-234/Power-Bi-Hospitality-Analysis) · [HR Analytics](https://github.com/AryanGupta-234/Power-BI-HR-Analytics) · [Coffee Sales](https://github.com/AryanGupta-234/Excel-Coffee-Sales-Dashboard) · [Simple-music-player](https://github.com/AryanGupta-234/Simple-music-player)
 
 </details>
-
-## Archive
-
-<details>
-<summary>Earlier projects</summary>
-
-- [Hospitality Analysis](https://github.com/AryanGupta-234/Power-Bi-Hospitality-Analysis) · Power BI
-- [HR Analytics](https://github.com/AryanGupta-234/Power-BI-HR-Analytics) · Power BI
-- [Coffee Sales](https://github.com/AryanGupta-234/Excel-Coffee-Sales-Dashboard) · Excel
-- [Image-fitter](https://github.com/AryanGupta-234/Image-fitter) · [Simple-music-player](https://github.com/AryanGupta-234/Simple-music-player)
-
-</details>
-
----
-
-<div align="center">
-
-[NOBAD](https://nobad-platform.nobad-studio.workers.dev/) · [GitHub organization](https://github.com/nobad-studio) · [LinkedIn](https://www.linkedin.com/in/aryan-gupta-0163a1240/)
-
-</div>
