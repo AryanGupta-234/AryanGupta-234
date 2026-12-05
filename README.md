@@ -2,21 +2,18 @@
 
 ## NOBAD Studio
 
-**Software with a point of view.** Open-source software built with privacy in mind.
+**Software with a point of view.**
 
-[Website](https://nobad-platform.nobad-studio.workers.dev/) · [GitHub organization](https://github.com/nobad-studio) · [All public repositories](https://github.com/orgs/nobad-studio/repositories)
+<div align="center">
+<p><a href="https://github.com/nobad-studio/find"><img src="./assets/nobad-card-find.svg" width="50%" alt="NOBAD Find · Local Windows search by filename, document text, meaning, and photo content. Open repository." /></a><a href="https://github.com/nobad-studio/Nobad-VPN"><img src="./assets/nobad-card-nobad-vpn.svg" width="50%" alt="NOBAD VPN · WireGuard for Windows with a kill switch, DNS leak protection, and network trust checks. Open repository." /></a><br />
+<a href="https://github.com/nobad-studio/file-bridge"><img src="./assets/nobad-card-file-bridge.svg" width="50%" alt="NOBAD File Bridge · Browse, edit, sync, and back up server files. Built with @harshRaj1601. Open repository." /></a><a href="https://github.com/nobad-studio/website"><img src="./assets/nobad-card-website.svg" width="50%" alt="website · Source for the NOBAD Studio website and product pages. Open repository." /></a><br />
+<a href="https://github.com/nobad-studio/memory"><img src="./assets/nobad-card-memory.svg" width="50%" alt="memory · Shared project decisions, contributor notes, and open items. Open repository." /></a><a href="https://github.com/nobad-studio/.github"><img src="./assets/nobad-card-community.svg" width="50%" alt=".github · NOBAD organization profile and shared community files. Open repository." /></a></p>
 
-### Products
+[Website](https://nobad-platform.nobad-studio.workers.dev/) · [All NOBAD repositories](https://github.com/orgs/nobad-studio/repositories)
 
-- **[NOBAD Find](https://github.com/nobad-studio/find)** · Search files, documents, and photos on Windows without sending your data to the cloud. [Download](https://github.com/nobad-studio/find/releases)
-- **[NOBAD VPN](https://github.com/nobad-studio/Nobad-VPN)** · WireGuard for Windows with a kill switch and network trust checks. [Download](https://github.com/nobad-studio/Nobad-VPN/releases?q=vpn-v)
-- **[NOBAD File Bridge](https://github.com/nobad-studio/file-bridge)** · Browse, edit, sync, and back up server files. Built with [@harshRaj1601](https://github.com/harshRaj1601). [Download](https://github.com/nobad-studio/file-bridge/releases)
+Downloads: [Find](https://github.com/nobad-studio/find/releases) · [VPN](https://github.com/nobad-studio/Nobad-VPN/releases?q=vpn-v) · [File Bridge](https://github.com/nobad-studio/file-bridge/releases)
 
-### Studio repositories
-
-- **[website](https://github.com/nobad-studio/website)** · Source for the studio website and product pages.
-- **[memory](https://github.com/nobad-studio/memory)** · Shared project decisions, open items, and contributor notes.
-- **[.github](https://github.com/nobad-studio/.github)** · Organization profile and community files.
+</div>
 
 ## Personal dashboard
 
