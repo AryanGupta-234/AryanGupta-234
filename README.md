@@ -1,168 +1,114 @@
 <div align="center">
 
-# ARYAN GUPTA
+<sub>NOBAD STUDIO / BUILDER PROFILE</sub>
 
-**Founder of [NOBAD](https://nobad-platform.nobad-studio.workers.dev/) · Systems & automation engineer building privacy-first software with AI.**
+# Aryan Gupta
 
-[![NOBAD](https://img.shields.io/badge/NOBAD-software_with_a_point_of_view-FF4D00?style=flat-square)](https://nobad-platform.nobad-studio.workers.dev/)
-[![GitHub organization](https://img.shields.io/badge/GitHub-nobad--studio-111827?style=flat-square&logo=github)](https://github.com/nobad-studio)
-[![NOBAD VPN](https://img.shields.io/github/v/release/nobad-studio/Nobad-VPN?filter=vpn-v*&label=NOBAD%20VPN&style=flat-square&color=111827)](https://github.com/nobad-studio/Nobad-VPN/releases)
-[![NOBAD Find](https://img.shields.io/github/v/release/nobad-studio/Nobad-VPN?filter=find-v*&label=NOBAD%20Find&style=flat-square&color=111827)](https://github.com/nobad-studio/Nobad-VPN/releases?q=find-v)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-gupta-0163a1240/)
+**I build Windows software that keeps your data yours.**
+
+Founder of **NOBAD** · Systems & automation engineer
+
+[**Explore NOBAD**](https://nobad-platform.nobad-studio.workers.dev/) · [**Open source**](https://github.com/nobad-studio) · [**LinkedIn**](https://www.linkedin.com/in/aryan-gupta-0163a1240/)
+
+[Products](#products) · [The Lab](#the-lab) · [Engineering](#engineering) · [Archive](#archive)
 
 </div>
 
 <div align="center">
-
-[Studio](#01--pixel-studio) · [Products](#02--product-console) · [Lab](#03--personal-lab) · [Engineering](#04--engineering) · [Archive](#05--archive)
-
+  <img src="./assets/nobad-studio.svg" width="880" alt="NOBAD Pixel Studio, an animated developer room with weather, public GitHub activity, languages, and an IST snapshot" />
 </div>
-
-## 01 / Pixel Studio
 
 <div align="center">
-<img src="./assets/nobad-studio.svg" width="100%" alt="Animated NOBAD developer studio with weather, public GitHub activity, languages and IST snapshot"/>
+  <sub>PIXEL STUDIO · LUCKNOW, INDIA · SCHEDULED SNAPSHOTS FROM GITHUB ACTIONS</sub>
 </div>
 
-```text
-NOBAD://STUDIO
-  mission    privacy-first software
-  domains    systems / automation / security / local AI
-  workflow   observe -> design -> build -> verify -> ship
-```
+---
 
-## 02 / Product Console
+## Products
 
-**[NOBAD Studio](https://github.com/nobad-studio)** — Private, open-source Windows software. No accounts, no telemetry. Releases built by CI and attested.
+**NOBAD Studio** makes open-source Windows tools with privacy built in.
 
 <table>
 <tr>
-<td width="12%" align="center"><img src="./assets/console-vpn.svg" width="84" alt="Security"/></td>
-<td>
-
-### [NOBAD VPN](https://nobad-platform.nobad-studio.workers.dev/products/vpn/)
-
-WireGuard VPN with kill switch, DNS leak blocking, Network Intelligence and Evil Twin network trust grading.
-
-`Python` `WireGuard` `Security`
-
-[Source](https://github.com/nobad-studio/Nobad-VPN) · [Releases](https://github.com/nobad-studio/Nobad-VPN/releases?q=vpn-v)
-
+<td width="64" align="center" valign="middle"><img src="./assets/console-find.svg" width="48" alt="" /></td>
+<td valign="top">
+<sub>01 / SEARCH</sub><br />
+<strong>NOBAD Find</strong><br />
+Find a document by what it says, or a photo by what’s in it. The search runs on your PC.<br />
+<a href="https://github.com/nobad-studio/find/releases"><strong>Download Find →</strong></a> · <a href="https://github.com/nobad-studio/find">Source</a>
 </td>
 </tr>
 <tr>
-<td align="center"><img src="./assets/console-find.svg" width="84" alt="Search"/></td>
-<td>
-
-### [NOBAD Find](https://nobad-platform.nobad-studio.workers.dev/products/find/)
-
-Offline file discovery by filename, document contents, semantic meaning and photo content. Nothing leaves your PC.
-
-`Python` `Flutter` `Local AI` `Privacy`
-
-[Source](https://github.com/nobad-studio/find) · [Releases](https://github.com/nobad-studio/Nobad-VPN/releases?q=find-v)
-
+<td align="center" valign="middle"><img src="./assets/console-vpn.svg" width="48" alt="" /></td>
+<td valign="top">
+<sub>02 / NETWORK</sub><br />
+<strong>NOBAD VPN</strong><br />
+A WireGuard client that grades unfamiliar Wi-Fi networks, blocks DNS leaks, and can keep traffic blocked if the tunnel drops.<br />
+<a href="https://github.com/nobad-studio/Nobad-VPN/releases?q=vpn-v"><strong>Get VPN →</strong></a> · <a href="https://github.com/nobad-studio/Nobad-VPN">Source</a>
 </td>
 </tr>
 <tr>
-<td align="center"><img src="./assets/console-bridge.svg" width="84" alt="File transfer"/></td>
-<td>
-
-### [NOBAD File Bridge](https://nobad-platform.nobad-studio.workers.dev/products/file-bridge/)
-
-Open, copy, edit and back up website and server files from your PC. In development with [@harshRaj1601](https://github.com/harshRaj1601).
-
-`Python` `SFTP` `Sync` `Encrypted vault`
-
-[Source](https://github.com/nobad-studio/file-bridge)
-
+<td align="center" valign="middle"><img src="./assets/console-bridge.svg" width="48" alt="" /></td>
+<td valign="top">
+<sub>03 / TRANSFER</sub><br />
+<strong>NOBAD File Bridge</strong><br />
+Open, edit, sync, and back up server files from your PC over SFTP. In development with <a href="https://github.com/harshRaj1601">harshRaj1601</a>.<br />
+<a href="https://github.com/nobad-studio/file-bridge"><strong>View File Bridge →</strong></a>
 </td>
 </tr>
 </table>
 
 <details>
-<summary>Studio infrastructure</summary>
+<summary>Behind the studio</summary>
 
-| Repository | Purpose |
-|---|---|
-| [website](https://github.com/nobad-studio/website) | Product website |
-| [memory](https://github.com/nobad-studio/memory) | Shared decisions for contributors and AI assistants |
-| [.github](https://github.com/nobad-studio/.github) | Organization profile and community files |
+[Product website source](https://github.com/nobad-studio/website) · [Contributor decisions](https://github.com/nobad-studio/memory) · [Community files](https://github.com/nobad-studio/.github)
 
 </details>
 
-## 03 / Personal Lab
+## The Lab
 
 <table>
-<tr><td width="50%" valign="top">
-
-<img src="./assets/console-senti.svg" width="64" alt="AI assistant"/>
-
-### [SENTI](https://github.com/AryanGupta-234/SENTI)
-
-Local-first Windows 11 AI assistant that observes system state, explains it using a local model and runs only approved actions.
-
-`Python` `Ollama` `Local LLM` `Windows`
-
-[Research: P1](https://github.com/AryanGupta-234/P1-)
-
-</td><td width="50%" valign="top">
-
-<img src="./assets/console-auto.svg" width="64" alt="Automation"/>
-
-### [PyAutoPilot](https://github.com/AryanGupta-234/PyAutoPilot)
-
-Scans Python script imports and installs missing packages to help scripts run on a fresh machine.
-
-`Python` `pip` `Automation`
-
-</td></tr>
+<tr>
+<td width="64" align="center" valign="middle"><img src="./assets/console-senti.svg" width="40" alt="" /></td>
+<td><a href="https://github.com/AryanGupta-234/SENTI"><strong>SENTI</strong></a><br />A local Windows 11 assistant that inspects system state, explains what it sees, and runs only approved actions.<br /><code>Python</code> <code>Ollama</code> <code>Windows</code></td>
+</tr>
+<tr>
+<td align="center" valign="middle"><img src="./assets/console-auto.svg" width="40" alt="" /></td>
+<td><a href="https://github.com/AryanGupta-234/PyAutoPilot"><strong>PyAutoPilot</strong></a><br />Gets a Python script running on a fresh machine by finding and installing its missing dependencies.<br /><code>Python</code> <code>pip</code> <code>Automation</code></td>
+</tr>
 </table>
 
-## 04 / Engineering
+## Engineering
 
-**Tata Consultancy Services — Core Banking Production Operations**
+At **Tata Consultancy Services**, I build tools that help keep core banking systems reliable. I automate RHEL health checks, validate transactions in IBM DB2, and route batch failures into ServiceNow and SendGrid.
 
-I engineer automation for core banking platforms on Red Hat Enterprise Linux, focusing on proactive monitoring, batch workflows, database validation and incident automation.
+~~~text
+01  OBSERVE     RHEL health checks + batch jobs
+02  VALIDATE    IBM DB2 transaction checks
+03  RESPOND     ServiceNow incidents + SendGrid alerts
+~~~
 
-```text
-  MONITOR        VALIDATE        RESPOND         NOTIFY
-  Bash / RHEL -> IBM DB2     -> ServiceNow   -> SendGrid
-                    ^
-              cron / scheduled workflows
-```
-
-Outside work, I define software requirements, establish rules and verification checks, and direct AI coding agents to build and test privacy-first tools.
-
-### Technical inventory
-
-| Domain | Toolkit |
-|---|---|
-| Systems | RHEL, Linux, Windows, AWS |
-| Automation | Bash, cron, PowerShell, Python |
-| Data | IBM DB2, SQL, Power BI, Excel |
-| Integrations | ServiceNow REST API, SendGrid |
-| AI engineering | Claude, AI coding agents, Ollama |
-| Development | Flutter, Git, GitHub Actions |
-
-## 05 / Archive
+The same approach shapes my side projects: **measure what changed, verify the result, and make changes reversible where possible.** I use local models where they help and keep the rules for taking action explicit.
 
 <details>
-<summary>Data analytics and dashboards</summary>
+<summary>Tools I build with</summary>
 
-| Project | Focus |
-|---|---|
-| [Hospitality Analysis](https://github.com/AryanGupta-234/Power-Bi-Hospitality-Analysis) | Power BI — revenue, occupancy, ADR, RevPAR |
-| [HR Analytics](https://github.com/AryanGupta-234/Power-BI-HR-Analytics) | Power BI — work preferences and leave trends |
-| [Coffee Sales](https://github.com/AryanGupta-234/Excel-Coffee-Sales-Dashboard) | Excel dashboard |
+- **Systems & delivery:** RHEL, Windows, AWS, Git, GitHub Actions
+- **Automation & integrations:** Bash, cron, PowerShell, Python, ServiceNow REST, SendGrid
+- **Data:** IBM DB2, SQL, Power BI, Excel
+- **Apps & AI:** Flutter, Ollama, Claude and other coding agents
 
 </details>
 
-<details>
-<summary>Desktop utilities</summary>
+## Archive
 
-- [Image-fitter](https://github.com/AryanGupta-234/Image-fitter)
-- [Simple-music-player](https://github.com/AryanGupta-234/Simple-music-player)
+<details>
+<summary>Data projects and desktop utilities</summary>
+
+- [Hospitality Analysis](https://github.com/AryanGupta-234/Power-Bi-Hospitality-Analysis) · Power BI dashboard for revenue and occupancy
+- [HR Analytics](https://github.com/AryanGupta-234/Power-BI-HR-Analytics) · Power BI dashboard for work preferences and leave trends
+- [Coffee Sales](https://github.com/AryanGupta-234/Excel-Coffee-Sales-Dashboard) · Excel sales dashboard
+- [Image-fitter](https://github.com/AryanGupta-234/Image-fitter) · [Simple-music-player](https://github.com/AryanGupta-234/Simple-music-player)
 
 </details>
 
@@ -170,10 +116,8 @@ Outside work, I define software requirements, establish rules and verification c
 
 <div align="center">
 
-**NOBAD — SOFTWARE WITH A POINT OF VIEW.**
+**NOBAD / SOFTWARE WITH A POINT OF VIEW**
 
-[Website](https://nobad-platform.nobad-studio.workers.dev/) · [Organization](https://github.com/nobad-studio) · [LinkedIn](https://www.linkedin.com/in/aryan-gupta-0163a1240/)
-
-<sub>Built with curiosity. Designed for privacy.</sub>
+[Studio](https://nobad-platform.nobad-studio.workers.dev/) · [GitHub organization](https://github.com/nobad-studio) · [LinkedIn](https://www.linkedin.com/in/aryan-gupta-0163a1240/)
 
 </div>
