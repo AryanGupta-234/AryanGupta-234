@@ -176,10 +176,38 @@ def render(data, avatar):
     description=f"GitHub profile for Aryan Gupta. {total.group(1)} contributions in the last year. Current streak {current} days. Best streak {longest} days."
     return '<svg xmlns="http://www.w3.org/2000/svg" width="832" height="944" viewBox="0 0 832 944" role="img" aria-labelledby="dashboard-title dashboard-desc"><title id="dashboard-title">Aryan Gupta · GitHub Dashboard</title><desc id="dashboard-desc">'+escape(description)+'</desc>'+''.join(p)+'</svg>\n'
 
+def write_panels(content, asset_dir):
+    """Split the artwork into README panels with independently linkable cards."""
+    panels = [
+        ("dashboard-overview.svg", 0, 0, 832, 385, "Aryan Gupta profile information and public GitHub stats"),
+        ("dashboard-pyautopilot.svg", 0, 385, 416, 160, "PyAutoPilot · Python dependency installer"),
+        ("dashboard-image-fitter.svg", 416, 385, 416, 160, "Image-fitter · Desktop image padding tool"),
+        ("dashboard-instagram.svg", 0, 545, 416, 160, "instagram_api-using-flask · Instagram reel tools"),
+        ("dashboard-vpn.svg", 416, 545, 416, 160, "NOBAD VPN · WireGuard client for Windows"),
+        ("dashboard-activity.svg", 0, 705, 832, 239, "GitHub contribution heatmap and streaks"),
+    ]
+    markers = (
+        '<rect x="13" y="385" width="394"',
+        '<rect x="419" y="385" width="394"',
+        '<rect x="13" y="545" width="394"',
+        '<rect x="419" y="545" width="394"',
+        '<rect x="13" y="725" width="806"',
+    )
+    offsets = [content.index('<rect '), *(content.index(m) for m in markers), content.rindex('</svg>')]
+    if any(b <= a for a, b in zip(offsets, offsets[1:])):
+        raise ValueError('Unexpected dashboard panel order')
+    for i, (name, x, y, w, h, title) in enumerate(panels):
+        body = content[offsets[i]:offsets[i+1]]
+        header = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
+                  f'viewBox="{x} {y} {w} {h}" role="img"><title>{escape(title)}</title>')
+        panel = header + rect(x, y, w, h, BG) + body + '</svg>\n'
+        (asset_dir / name).write_text(panel, encoding='utf-8')
+
 if __name__=='__main__':
     location=Path(__file__).resolve().parent
     asset_dir=location.parent/'assets' if (location.parent/'assets'/'dashboard-avatar.svg').is_file() else location
     snapshot=Path(os.environ['NOBAD_DASH_SNAPSHOT']) if 'NOBAD_DASH_SNAPSHOT' in os.environ else None
     avatar=(asset_dir/'dashboard-avatar.svg').read_text(encoding='utf-8')
     content=render(collect(snapshot),avatar)
+    write_panels(content, asset_dir)
     (asset_dir/'profile-dashboard.svg').write_text(content,encoding='utf-8')

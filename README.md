@@ -8,9 +8,10 @@
 
 [GitHub](https://github.com/AryanGupta-234) · [Website](https://nobad-platform.nobad-studio.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/aryan-gupta-0163a1240/)
 
-<img src="./assets/profile-dashboard.svg" width="832" alt="Aryan Gupta. Founder of NOBAD · Systems &amp; automation engineer, building privacy-first software with AI. Dashboard with public GitHub stats, four featured projects and a contribution heatmap." />
-
-[PyAutoPilot](https://github.com/AryanGupta-234/PyAutoPilot) · [Image-fitter](https://github.com/AryanGupta-234/Image-fitter) · [Instagram Flask app](https://github.com/AryanGupta-234/instagram_api-using-flask) · [NOBAD VPN](https://github.com/nobad-studio/Nobad-VPN)
+<p><a href="https://github.com/AryanGupta-234?tab=repositories"><img src="./assets/dashboard-overview.svg" width="832" alt="Aryan Gupta. Founder of NOBAD · Systems &amp; automation engineer, building privacy-first software with AI. Public GitHub stats and featured projects." /></a><br />
+<a href="https://github.com/AryanGupta-234/PyAutoPilot"><img src="./assets/dashboard-pyautopilot.svg" width="50%" alt="Open PyAutoPilot on GitHub" /></a><a href="https://github.com/AryanGupta-234/Image-fitter"><img src="./assets/dashboard-image-fitter.svg" width="50%" alt="Open Image-fitter on GitHub" /></a><br />
+<a href="https://github.com/AryanGupta-234/instagram_api-using-flask"><img src="./assets/dashboard-instagram.svg" width="50%" alt="Open instagram_api-using-flask on GitHub" /></a><a href="https://github.com/nobad-studio/Nobad-VPN"><img src="./assets/dashboard-vpn.svg" width="50%" alt="Open NOBAD VPN on GitHub" /></a><br />
+<a href="https://github.com/AryanGupta-234?tab=overview#js-contribution-activity"><img src="./assets/dashboard-activity.svg" width="832" alt="Open the GitHub contribution activity and streaks" /></a></p>
 
 </div>
 
