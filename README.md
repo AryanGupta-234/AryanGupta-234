@@ -52,8 +52,8 @@ A WireGuard client that grades unfamiliar Wi-Fi networks, blocks DNS leaks, and 
 <td valign="top">
 <sub>03 / TRANSFER</sub><br />
 <strong>NOBAD File Bridge</strong><br />
-Open, edit, sync, and back up server files from your PC over SFTP. In development with <a href="https://github.com/harshRaj1601">harshRaj1601</a>.<br />
-<a href="https://github.com/nobad-studio/file-bridge"><strong>View File Bridge →</strong></a>
+Open, edit, sync, and back up server files from your PC over SFTP. Built with <a href="https://github.com/harshRaj1601">harshRaj1601</a>.<br />
+<a href="https://github.com/nobad-studio/file-bridge/releases"><strong>Download File Bridge →</strong></a> · <a href="https://github.com/nobad-studio/file-bridge">Source</a>
 </td>
 </tr>
 </table>
